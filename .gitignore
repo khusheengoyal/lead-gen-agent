@@ -1,0 +1,18 @@
+# Secrets - never commit API keys
+.env
+
+# Virtual environment - everyone creates their own, no need to share it
+venv/
+
+# Python cache files - auto-generated, not source code
+__pycache__/
+*.pyc
+
+# Output files - may contain real personal data (lead info), never commit
+output/
+output_leads.csv
+*_output.csv
+
+# OS/editor clutter
+.DS_Store
+.vscode/
