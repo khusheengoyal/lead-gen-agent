@@ -34,9 +34,15 @@ Upload a CSV of leads. For each one, the tool visits the company's website, read
 - Respects target sites' `robots.txt` and rate-limits requests
 - API keys and lead data are never hardcoded, logged, or committed to version control
 
-## Screenshot
+## Screenshots
 
-*(Screenshot of the Streamlit UI — upload screen and results table — goes here. Capture this once real openers are generating, so it shows genuine output.)*
+**Upload screen** — drag in a CSV and click one button:
+
+![Upload screen](assets/screenshot-upload.png)
+
+**Results table** — personalized openers generated for each lead:
+
+![Results table](assets/screenshot-results.png)
 
 ## Tech stack
 
