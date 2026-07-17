@@ -14,7 +14,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-USER_AGENT = "LeadGenOpenerBot/1.0 (+https://github.com/your-username/lead-gen-agent)"
+USER_AGENT = "LeadGenOpenerBot/1.0 (+https://github.com/khusheengoyal/lead-gen-agent)"
 REQUEST_TIMEOUT_SECONDS = 8
 POLITE_DELAY_SECONDS = 1.0
 
